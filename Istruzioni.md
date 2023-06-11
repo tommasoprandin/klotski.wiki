@@ -31,4 +31,7 @@ Nel caso utilizzaste IntelliJ vengono fornite delle configurazioni per l'esecuzi
     - run: compila ed esegue l'applicazione
     - image: crea un immagine runtime per l'applicazione
 
+## Diagrammi e documentazione
+La documentazione corredata si trova al seguente [[link|https://drive.google.com/drive/folders/1YeXZIv0I8A71u3VoL42PSkITvVEoP689?usp=sharing]]
+
 
